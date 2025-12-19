@@ -26,6 +26,16 @@ cd meu-projeto
 
 instale as dependencias necessárias
 npm install --save-dev eslint prettier eslint-config-prettier eslint-plugin-react eslint-plugin-react-hooks globals @eslint/js @eslint/eslintrc husky lint-staged
+inicie o eslint, após instalado e configure da forma que achar melhor ou siga a configuração abaixo:
+
+npm init @eslint/config@latest
+- To check syntax and find problems;
+- JavaScript modules (import/export);
+- React;
+- Yes (ou No, dependendo do seu projeto);
+- Browser
+
+Isso irá criar um arquivo eslint.config.mjs
 
 configure o ambiente (por padrão o CRA não suporta o ESlint v9) - Crie um .env na raíz do projeto e cole:
 DISABLE_ESLINT_PLUGIN=true
