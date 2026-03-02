@@ -26,7 +26,7 @@ cd meu-projeto
 
 instale as dependencias necessárias
 Detalhe, a partir da nova atualização do globals, ele não possui mais globals/index.js, resultante em erro, instale o globals separadamente depois das dependencias abaixo.
-npm install --save-dev eslint prettier eslint-config-prettier eslint-plugin-react eslint-plugin-react-hooks @eslint/eslintrc husky lint-staged
+npm install --save-dev eslint@8.57.1 prettier eslint-config-prettier eslint-plugin-react eslint-plugin-react-hooks @eslint/eslintrc husky lint-staged
 npm install -D globals@13.24.0 - Versão ainda compatível com o /index.js
 inicie o eslint, após instalado e configure da forma que achar melhor ou siga a configuração abaixo:
 
